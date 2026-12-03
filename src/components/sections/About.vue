@@ -77,12 +77,8 @@ useAboutAnimations(
       ref="textContainerRef"
       class="max-w-[1000px] px-5 mx-auto space-y-2 text-sm font-normal select-none dark:text-gray-300"
     >
-      <p
-        v-for="(paragraph, index) in paragraphs"
-        :key="index"
-        class="animate-line-ssr-safe animate-line paragraph-hidden"
-      >
-        {{ paragraph }}
+      <p class="animate-line-ssr-safe animate-line paragraph-hidden">
+        {{ data.value.about }}
       </p>
     </div>
   </section>
