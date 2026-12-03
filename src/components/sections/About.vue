@@ -21,7 +21,7 @@ const paragraphs = computed((): string[] => {
   const words = data.value.about.split(' ')
   const lines: string[] = []
   let currentLine = ''
-  const maxWordsPerLine = 23
+  const maxWordsPerLine = 25
 
   // Process each word and group them into lines
   for (const word of words) {
