@@ -21,7 +21,7 @@ const paragraphs = computed((): string[] => {
   const words = data.value.about.split(' ')
   const lines: string[] = []
   let currentLine = ''
-  const maxWordsPerLine = 14
+  const maxWordsPerLine = 16
 
   // Process each word and group them into lines
   for (const word of words) {
@@ -73,11 +73,16 @@ useAboutAnimations(
     <SharedHeader title="about me" :animation-options="headerAnimationOptions" />
 
     <!-- Text content broken into lines for animation -->
-    <div
-      class="max-w-full px-5 mx-auto space-y-2 text-sm font-normal select-none dark:text-gray-300"
+     <div
+      ref="textContainerRef"
+      class="max-w-[1000px] px-5 mx-auto space-y-2 text-sm font-normal select-none dark:text-gray-300"
     >
-      <p>
-        {{ data.about }}
+      <p
+        v-for="(paragraph, index) in paragraphs"
+        :key="index"
+        class="animate-line-ssr-safe animate-line paragraph-hidden"
+      >
+        {{ paragraph }}
       </p>
     </div>
   </section>
