@@ -227,6 +227,6 @@ const breakpoints = {
 }
 
 .projects__actions {
-  @apply flex items-center mt-5 gap-2;
+  @apply flex items-center mt-5 mb-3 gap-2;
 }
 </style>
