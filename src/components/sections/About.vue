@@ -61,7 +61,7 @@ useAboutAnimations(
     textContainerRef,
   },
   {
-    triggerStart: 'top 75%',
+    triggerStart: 'top 50%',
     textRevealDelay: 1200,
   },
 )
