@@ -74,9 +74,9 @@ useAboutAnimations(
 
     <!-- Text content broken into lines for animation -->
     <div
-      class="max-w-[1000px] px-5 mx-auto space-y-2 text-sm font-normal select-none dark:text-gray-300"
+      class="max-w-full px-5 mx-auto space-y-2 text-sm font-normal select-none dark:text-gray-300"
     >
-      <p class="animate-line-ssr-safe animate-line paragraph-hidden">
+      <p>
         {{ data.about }}
       </p>
     </div>
