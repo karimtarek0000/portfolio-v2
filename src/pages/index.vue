@@ -1,8 +1,8 @@
 <template>
   <main class="layout-container">
-    <SectionsSkills />
     <SectionsAbout />
     <SectionsExperience />
+    <SectionsSkills />
   </main>
 
   <SectionsProjects />
