@@ -19,7 +19,7 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:image',
-          content: 'https://drive.google.com/uc?export=view&id=1mfL2pd0ny2PQrONjTyUuG9Lw64gs6c2Q',
+          content: 'https://drive.google.com/uc?export=view&id=1JoK7cHXkj_4mglQSG4FSaQ8-6c5BbpJ0',
         },
         {
           property: 'og:title',
