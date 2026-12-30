@@ -15,19 +15,19 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Karim Tarek - Frontend Software Engineer. Explore my portfolio showcasing web development projects, technical skills, and professional experience.',
+            'Frontend developer with 4+ years of experience in React, Next.js, Vue and Nuxt. I started at a software house on client projects, then spent 3 years at HectarApp, a Saudi product company, building SaaS for the real-estate market: hectar.io, a marketplace where people buy and rent property, and Hectar Plus, a B2B platform with a management dashboard, used by more than 30 real-estate companies (hectarplus.com).',
         },
         {
           property: 'og:image',
-          content: '',
+          content: 'https://drive.google.com/uc?export=view&id=1mfL2pd0ny2PQrONjTyUuG9Lw64gs6c2Q',
         },
         {
           property: 'og:title',
-          content: 'Karim Tarek - Frontend Software Engineer',
+          content: 'Karim Tarek Abdel Aziz - Frontend Engineer (React/Vue/Next.js/Nuxt,TypeScript, Node) 4+ years of experience',
         },
         {
           property: 'og:description',
-          content: 'Frontend Software Engineer | Explore my portfolio',
+          content: 'Frontend developer with 4+ years of experience in React, Next.js, Vue and Nuxt. I started at a software house on client projects, then spent 3 years at HectarApp, a Saudi product company, building SaaS for the real-estate market: hectar.io, a marketplace where people buy and rent property, and Hectar Plus, a B2B platform with a management dashboard, used by more than 30 real-estate companies (hectarplus.com).',
         },
         {
           property: 'og:type',
@@ -38,7 +38,7 @@ export default defineNuxtConfig({
           content: 'https://portfolio-v2-sigma-rust.vercel.app/',
         },
       ],
-      title: 'karim tarek - Frontend Engineer',
+      title:  'Karim Tarek Abdel Aziz - Frontend Engineer (React/Vue/Next.js/Nuxt,TypeScript, Node) 4+ years of experience',
       link: [
         { rel: 'dns-prefetch', href: 'https://drive.google.com' },
         {
