@@ -1,7 +1,7 @@
 <template>
   <section class="py-10 mt-20 projects glassmorphism">
     <SharedHeader
-      title="projects"
+      title="products & projects"
       :animation-options="{
         triggerStart: 'top 85%',
         duration: 1.2,
