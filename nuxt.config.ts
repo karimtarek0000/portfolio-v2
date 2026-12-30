@@ -10,7 +10,7 @@ export default defineNuxtConfig({
       meta: [
         {
           name: 'google-site-verification',
-          content: '4RO_bRh5fWXWNWU_LsETY6WTBH8BUOxYYYNxSAj6P10',
+          content: '-jwrIwbTpFX7CT9wRtFK8VHs7q5S1_Bt4kF7BuPgnQc',
         },
         {
           name: 'description',
