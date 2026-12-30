@@ -277,7 +277,7 @@ onBeforeUnmount(() => {
 
 .timeline__description {
   @apply pl-3 text-sm leading-relaxed transition-all duration-300 border-l border-gray-700 
-         group-hover:border-primary-2 text-primary-3;
+         group-hover:border-primary-2 text-primary-3 whitespace-pre-line;
 }
 
 /* 
