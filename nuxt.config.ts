@@ -23,7 +23,7 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:title',
-          content:  'Karim Tarek Abdel Aziz - Frontend Developer (React/Vue/Next.js/Nuxt/TypeScript/Node) 4+ years of experience',
+          content: 'Karim Tarek Abdel Aziz - Frontend Developer (React/Vue/Next.js/Nuxt/TypeScript/Node) 4+ years of experience',
         },
         {
           property: 'og:description',
@@ -35,11 +35,12 @@ export default defineNuxtConfig({
         },
         {
           property: 'og:url',
-          content: 'https://portfolio-v2-sigma-rust.vercel.app/',
+          content: 'https://karim-tarek.vercel.app/',
         },
       ],
-      title:  'Karim Tarek - Frontend Developer',
+      title: 'Karim Tarek - Frontend Developer',
       link: [
+        { rel: 'canonical', href: 'https://karim-tarek.vercel.app/' },
         { rel: 'dns-prefetch', href: 'https://drive.google.com' },
         {
           rel: 'preload',
@@ -83,7 +84,7 @@ export default defineNuxtConfig({
 
   site: {
     url: 'https://karim-tarek.vercel.app',
-    name: 'Karim tarek - Frontend Engineer',
+    name: 'Karim Tarek - Frontend Developer',
   },
 
   image: {
