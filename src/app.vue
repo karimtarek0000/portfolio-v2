@@ -3,7 +3,7 @@ const data = useState('data')
 
 await callOnce(async () => {
   const { data: fetchedData } = await useFetch(
-    'https://jsonblob.com/api/jsonBlob/01a2c7fd-f0d9-7b45-8097-ff00a1c4a86c',
+    'https://jsonblob.com/api/jsonBlob/01a2c832-95c3-7f1b-b83e-7546539ce021',
     {
       key: 'data-portfolio',
     },
